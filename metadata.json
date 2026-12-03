@@ -1,0 +1,11 @@
+{
+  "name": "USA Virtual Android Pro",
+  "description": "Interactive USA-configured virtual Android smartphone simulator featuring live Google Workspace OAuth, Gmail, YouTube, Google Maps, Chrome, Google Search, scientific calculator, network diagnostics, and IndexedDB persistence.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
